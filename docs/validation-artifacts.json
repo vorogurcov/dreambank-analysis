@@ -1,0 +1,482 @@
+{
+  "run-1": {
+    "status": "PASS",
+    "counts": {
+      "csv": 30,
+      "parquet": 3,
+      "png": 13
+    },
+    "files": [
+      {
+        "file": "extended/aggression_kwic_audit.csv",
+        "bytes_equal": true,
+        "size": 39705
+      },
+      {
+        "file": "extended/aggression_lexical_markers_by_dream.csv",
+        "bytes_equal": false,
+        "size": 1725462
+      },
+      {
+        "file": "extended/aggression_lexical_markers_by_series.csv",
+        "bytes_equal": true,
+        "size": 1494
+      },
+      {
+        "file": "extended/aggression_marker_frequency.csv",
+        "bytes_equal": true,
+        "size": 215
+      },
+      {
+        "file": "extended/aggression_sex_comparisons.csv",
+        "bytes_equal": true,
+        "size": 2005
+      },
+      {
+        "file": "extended/barb_sanders_b_vs_b2.csv",
+        "bytes_equal": true,
+        "size": 1676
+      },
+      {
+        "file": "extended/barb_sanders_halves.csv",
+        "bytes_equal": true,
+        "size": 1706
+      },
+      {
+        "file": "extended/barb_sanders_spearman.csv",
+        "bytes_equal": true,
+        "size": 32
+      },
+      {
+        "file": "extended/fisher_power_known_rates.csv",
+        "bytes_equal": true,
+        "size": 149
+      },
+      {
+        "file": "extended/izzy_anger_by_age_and_length_bin.csv",
+        "bytes_equal": true,
+        "size": 2220
+      },
+      {
+        "file": "extended/izzy_anger_rate_model_cluster.csv",
+        "bytes_equal": true,
+        "size": 1322
+      },
+      {
+        "file": "extended/izzy_anger_rate_model_hc3.csv",
+        "bytes_equal": true,
+        "size": 1323
+      },
+      {
+        "file": "extended/izzy_anger_wald.csv",
+        "bytes_equal": true,
+        "size": 65
+      },
+      {
+        "file": "extended/izzy_halves_by_age.csv",
+        "bytes_equal": true,
+        "size": 7407
+      },
+      {
+        "file": "extended/izzy_halves_summary.csv",
+        "bytes_equal": true,
+        "size": 382
+      },
+      {
+        "file": "extended/izzy_name_candidates.csv",
+        "bytes_equal": true,
+        "size": 9843
+      },
+      {
+        "file": "extended/miami_lexical_aggression_tests.csv",
+        "bytes_equal": true,
+        "size": 1045
+      },
+      {
+        "file": "extended/minimum_detectable_difference.csv",
+        "bytes_equal": true,
+        "size": 2615
+      },
+      {
+        "file": "extended/nrc_emotion_cooccurrence.csv",
+        "bytes_equal": true,
+        "size": 15678
+      },
+      {
+        "file": "extended/school_topic_share_by_age.csv",
+        "bytes_equal": false,
+        "size": 401
+      },
+      {
+        "file": "extended/topics_base_vs_no_names.csv",
+        "bytes_equal": true,
+        "size": 1544
+      },
+      {
+        "file": "extended/topics_matching.csv",
+        "bytes_equal": false,
+        "size": 210
+      },
+      {
+        "file": "figures/01_emotions_by_age.png",
+        "bytes_equal": true,
+        "size": 149099
+      },
+      {
+        "file": "figures/02_length_vocabulary.png",
+        "bytes_equal": true,
+        "size": 83877
+      },
+      {
+        "file": "figures/03_topics_by_age.png",
+        "bytes_equal": true,
+        "size": 121445
+      },
+      {
+        "file": "figures/04_gender_metrics.png",
+        "bytes_equal": true,
+        "size": 72390
+      },
+      {
+        "file": "figures/05_words_by_gender.png",
+        "bytes_equal": true,
+        "size": 109227
+      },
+      {
+        "file": "figures/extended/barb_sanders_b2_minus_b.png",
+        "bytes_equal": true,
+        "size": 55488
+      },
+      {
+        "file": "figures/extended/izzy_anger_by_age_length_bins.png",
+        "bytes_equal": true,
+        "size": 90922
+      },
+      {
+        "file": "figures/extended/izzy_length_null_slope.png",
+        "bytes_equal": true,
+        "size": 32851
+      },
+      {
+        "file": "figures/extended/miami_lexical_aggression_prevalence.png",
+        "bytes_equal": true,
+        "size": 32361
+      },
+      {
+        "file": "figures/extended/minimum_detectable_difference.png",
+        "bytes_equal": true,
+        "size": 80546
+      },
+      {
+        "file": "figures/extended/nrc_mh_or_norms-f.png",
+        "bytes_equal": true,
+        "size": 103141
+      },
+      {
+        "file": "figures/extended/nrc_mh_or_norms-m.png",
+        "bytes_equal": true,
+        "size": 112718
+      },
+      {
+        "file": "figures/extended/school_topic_with_without_names.png",
+        "bytes_equal": true,
+        "size": 74322
+      },
+      {
+        "file": "gender_comparison.csv",
+        "bytes_equal": true,
+        "size": 1194
+      },
+      {
+        "file": "izzy_by_age.csv",
+        "bytes_equal": true,
+        "size": 1778
+      },
+      {
+        "file": "processed/dreams_simple.csv",
+        "bytes_equal": false,
+        "size": 42534342
+      },
+      {
+        "file": "processed/dreams_simple.parquet",
+        "bytes_equal": false,
+        "size": 23165058
+      },
+      {
+        "file": "processed/dreams_unique_simple.csv",
+        "bytes_equal": false,
+        "size": 33249585
+      },
+      {
+        "file": "processed/dreams_unique_simple.parquet",
+        "bytes_equal": false,
+        "size": 18349574
+      },
+      {
+        "file": "processed/series_simple.csv",
+        "bytes_equal": true,
+        "size": 5616
+      },
+      {
+        "file": "processed/series_simple.parquet",
+        "bytes_equal": true,
+        "size": 9503
+      },
+      {
+        "file": "topic_terms.csv",
+        "bytes_equal": true,
+        "size": 959
+      },
+      {
+        "file": "topics_by_age.csv",
+        "bytes_equal": false,
+        "size": 1503
+      },
+      {
+        "file": "words_by_gender.csv",
+        "bytes_equal": true,
+        "size": 27741
+      }
+    ]
+  },
+  "run-2": {
+    "status": "PASS",
+    "counts": {
+      "csv": 30,
+      "parquet": 3,
+      "png": 13
+    },
+    "files": [
+      {
+        "file": "extended/aggression_kwic_audit.csv",
+        "bytes_equal": true,
+        "size": 39705
+      },
+      {
+        "file": "extended/aggression_lexical_markers_by_dream.csv",
+        "bytes_equal": false,
+        "size": 1725462
+      },
+      {
+        "file": "extended/aggression_lexical_markers_by_series.csv",
+        "bytes_equal": true,
+        "size": 1494
+      },
+      {
+        "file": "extended/aggression_marker_frequency.csv",
+        "bytes_equal": true,
+        "size": 215
+      },
+      {
+        "file": "extended/aggression_sex_comparisons.csv",
+        "bytes_equal": true,
+        "size": 2005
+      },
+      {
+        "file": "extended/barb_sanders_b_vs_b2.csv",
+        "bytes_equal": true,
+        "size": 1676
+      },
+      {
+        "file": "extended/barb_sanders_halves.csv",
+        "bytes_equal": true,
+        "size": 1706
+      },
+      {
+        "file": "extended/barb_sanders_spearman.csv",
+        "bytes_equal": true,
+        "size": 32
+      },
+      {
+        "file": "extended/fisher_power_known_rates.csv",
+        "bytes_equal": true,
+        "size": 149
+      },
+      {
+        "file": "extended/izzy_anger_by_age_and_length_bin.csv",
+        "bytes_equal": true,
+        "size": 2220
+      },
+      {
+        "file": "extended/izzy_anger_rate_model_cluster.csv",
+        "bytes_equal": true,
+        "size": 1322
+      },
+      {
+        "file": "extended/izzy_anger_rate_model_hc3.csv",
+        "bytes_equal": true,
+        "size": 1323
+      },
+      {
+        "file": "extended/izzy_anger_wald.csv",
+        "bytes_equal": true,
+        "size": 65
+      },
+      {
+        "file": "extended/izzy_halves_by_age.csv",
+        "bytes_equal": true,
+        "size": 7407
+      },
+      {
+        "file": "extended/izzy_halves_summary.csv",
+        "bytes_equal": true,
+        "size": 382
+      },
+      {
+        "file": "extended/izzy_name_candidates.csv",
+        "bytes_equal": true,
+        "size": 9843
+      },
+      {
+        "file": "extended/miami_lexical_aggression_tests.csv",
+        "bytes_equal": true,
+        "size": 1045
+      },
+      {
+        "file": "extended/minimum_detectable_difference.csv",
+        "bytes_equal": true,
+        "size": 2615
+      },
+      {
+        "file": "extended/nrc_emotion_cooccurrence.csv",
+        "bytes_equal": true,
+        "size": 15678
+      },
+      {
+        "file": "extended/school_topic_share_by_age.csv",
+        "bytes_equal": false,
+        "size": 401
+      },
+      {
+        "file": "extended/topics_base_vs_no_names.csv",
+        "bytes_equal": true,
+        "size": 1544
+      },
+      {
+        "file": "extended/topics_matching.csv",
+        "bytes_equal": false,
+        "size": 210
+      },
+      {
+        "file": "figures/01_emotions_by_age.png",
+        "bytes_equal": true,
+        "size": 149099
+      },
+      {
+        "file": "figures/02_length_vocabulary.png",
+        "bytes_equal": true,
+        "size": 83877
+      },
+      {
+        "file": "figures/03_topics_by_age.png",
+        "bytes_equal": true,
+        "size": 121445
+      },
+      {
+        "file": "figures/04_gender_metrics.png",
+        "bytes_equal": true,
+        "size": 72390
+      },
+      {
+        "file": "figures/05_words_by_gender.png",
+        "bytes_equal": true,
+        "size": 109227
+      },
+      {
+        "file": "figures/extended/barb_sanders_b2_minus_b.png",
+        "bytes_equal": true,
+        "size": 55488
+      },
+      {
+        "file": "figures/extended/izzy_anger_by_age_length_bins.png",
+        "bytes_equal": true,
+        "size": 90922
+      },
+      {
+        "file": "figures/extended/izzy_length_null_slope.png",
+        "bytes_equal": true,
+        "size": 32851
+      },
+      {
+        "file": "figures/extended/miami_lexical_aggression_prevalence.png",
+        "bytes_equal": true,
+        "size": 32361
+      },
+      {
+        "file": "figures/extended/minimum_detectable_difference.png",
+        "bytes_equal": true,
+        "size": 80546
+      },
+      {
+        "file": "figures/extended/nrc_mh_or_norms-f.png",
+        "bytes_equal": true,
+        "size": 103141
+      },
+      {
+        "file": "figures/extended/nrc_mh_or_norms-m.png",
+        "bytes_equal": true,
+        "size": 112718
+      },
+      {
+        "file": "figures/extended/school_topic_with_without_names.png",
+        "bytes_equal": true,
+        "size": 74322
+      },
+      {
+        "file": "gender_comparison.csv",
+        "bytes_equal": true,
+        "size": 1194
+      },
+      {
+        "file": "izzy_by_age.csv",
+        "bytes_equal": true,
+        "size": 1778
+      },
+      {
+        "file": "processed/dreams_simple.csv",
+        "bytes_equal": false,
+        "size": 42534342
+      },
+      {
+        "file": "processed/dreams_simple.parquet",
+        "bytes_equal": false,
+        "size": 23165058
+      },
+      {
+        "file": "processed/dreams_unique_simple.csv",
+        "bytes_equal": false,
+        "size": 33249585
+      },
+      {
+        "file": "processed/dreams_unique_simple.parquet",
+        "bytes_equal": false,
+        "size": 18349574
+      },
+      {
+        "file": "processed/series_simple.csv",
+        "bytes_equal": true,
+        "size": 5616
+      },
+      {
+        "file": "processed/series_simple.parquet",
+        "bytes_equal": true,
+        "size": 9503
+      },
+      {
+        "file": "topic_terms.csv",
+        "bytes_equal": true,
+        "size": 959
+      },
+      {
+        "file": "topics_by_age.csv",
+        "bytes_equal": false,
+        "size": 1503
+      },
+      {
+        "file": "words_by_gender.csv",
+        "bytes_equal": true,
+        "size": 27741
+      }
+    ]
+  }
+}
