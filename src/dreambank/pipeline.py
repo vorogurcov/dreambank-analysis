@@ -122,7 +122,14 @@ def run(config: PipelineConfig | None = None) -> ParsedArchive:
     logger.info("Обработал архив: %s", processed)
     logger.info("Table export completed in %.2fs", time.monotonic() - stage)
     _run_experiments(processed, output, figures, workers)
-    (output / "run.json").write_text(json.dumps({"corpus": snapshot["id"], "counts": counts, "workers": workers, "duration_seconds": time.monotonic() - started}, indent=2) + "\n")
+    from dreambank.reporting import export_results
+
+    stage = time.monotonic()
+    logger.info("Exporting Grafana dashboard from completed analysis results")
+    charts, dashboard = export_results(output, snapshot["id"])
+    run_id = json.loads(charts.read_text())["run_id"]
+    logger.info("Dashboard export completed in %.2fs: %s", time.monotonic() - stage, output / "grafana")
+    (output / "run.json").write_text(json.dumps({"run_id": run_id, "corpus": snapshot["id"], "counts": counts, "workers": workers, "dashboard": str(dashboard.relative_to(output)), "duration_seconds": time.monotonic() - started}, indent=2) + "\n")
     logger.info("Записал результаты: %s", output)
     return archive
 

@@ -378,6 +378,14 @@ class PipelineTests(unittest.TestCase):
                 figure = output / "figures" / name
                 self.assertGreater(figure.stat().st_size, 1000)
             self.assertTrue((output / "processed" / "dreams_simple.parquet").is_file())
+            charts = json.loads((output / "charts.json").read_text())
+            dashboard = json.loads((output / "grafana/dreambank.json").read_text())
+            metadata = json.loads((output / "run.json").read_text())
+            self.assertEqual(metadata["run_id"], charts["run_id"])
+            self.assertIn(metadata["run_id"], dashboard["description"])
+            self.assertEqual(metadata["dashboard"], "grafana/dreambank.json")
+            self.assertEqual(len(charts["tables"]), 20)
+            self.assertEqual(len(pd.read_csv(output / "extended/izzy_anger_null_slopes.csv")), 200)
             plt.close("all")
 
 

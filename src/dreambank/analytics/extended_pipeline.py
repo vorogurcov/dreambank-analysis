@@ -223,6 +223,10 @@ def run_length_anger(archive: ParsedArchive, output: Path, figures: Path) -> Non
     # Контроль «механики»: распределение нулевых наклонов
     observed_slope, null_slopes = ext.simulate_null_logit_slope(
         d, "anger_count", n_sim=200, seed=ext.RANDOM_SEED)
+    pd.DataFrame({"slope": null_slopes}).to_csv(
+        out / "izzy_anger_null_slopes.csv", index=False, encoding="utf-8-sig")
+    pd.DataFrame({"observed_slope": [observed_slope]}).to_csv(
+        out / "izzy_anger_observed_slope.csv", index=False, encoding="utf-8-sig")
     fig, ax = plt.subplots(figsize=(7, 4))
     ax.hist(null_slopes, bins=25, color="lightgray", edgecolor="gray")
     ax.axvline(observed_slope, color="crimson", label="данные")
