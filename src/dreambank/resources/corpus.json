@@ -1,0 +1,792 @@
+{
+  "id": "dreambank-zenodo18159468-hazel-v1",
+  "archive_url": "https://zenodo.org/records/18159468/files/dreambank.tar.xz?download=1",
+  "archive_sha256": "e24476e588d7d5e03e06b81c75c6429bb90ffe2f2ccc89bddea47060a4ee8d07",
+  "supplement_sha256": "3b6c5d849cba02bd3cc6b3e898057b35643329dc9655e6909d03af5083dda225",
+  "counts": {
+    "series": 97,
+    "records": 45246,
+    "unique_texts": 35026
+  },
+  "series": [
+    {
+      "series_id": "alta",
+      "reported_count": 422,
+      "parsed_count": 422
+    },
+    {
+      "series_id": "angie",
+      "reported_count": 48,
+      "parsed_count": 48
+    },
+    {
+      "series_id": "arlie",
+      "reported_count": 212,
+      "parsed_count": 212
+    },
+    {
+      "series_id": "b",
+      "reported_count": 3116,
+      "parsed_count": 3114
+    },
+    {
+      "series_id": "b-baseline",
+      "reported_count": 250,
+      "parsed_count": 250
+    },
+    {
+      "series_id": "b2",
+      "reported_count": 1138,
+      "parsed_count": 1138
+    },
+    {
+      "series_id": "bay_area_girls_456",
+      "reported_count": 234,
+      "parsed_count": 234
+    },
+    {
+      "series_id": "bay_area_girls_789",
+      "reported_count": 154,
+      "parsed_count": 154
+    },
+    {
+      "series_id": "bea1",
+      "reported_count": 223,
+      "parsed_count": 223
+    },
+    {
+      "series_id": "bea2",
+      "reported_count": 63,
+      "parsed_count": 63
+    },
+    {
+      "series_id": "betty",
+      "reported_count": 28,
+      "parsed_count": 28
+    },
+    {
+      "series_id": "blind-f",
+      "reported_count": 238,
+      "parsed_count": 238
+    },
+    {
+      "series_id": "blind-m",
+      "reported_count": 143,
+      "parsed_count": 143
+    },
+    {
+      "series_id": "bosnak",
+      "reported_count": 53,
+      "parsed_count": 53
+    },
+    {
+      "series_id": "chris",
+      "reported_count": 100,
+      "parsed_count": 100
+    },
+    {
+      "series_id": "chuck",
+      "reported_count": 75,
+      "parsed_count": 75
+    },
+    {
+      "series_id": "cicogna",
+      "reported_count": 74,
+      "parsed_count": 74
+    },
+    {
+      "series_id": "college-f",
+      "reported_count": 160,
+      "parsed_count": 159
+    },
+    {
+      "series_id": "college-m",
+      "reported_count": 160,
+      "parsed_count": 160
+    },
+    {
+      "series_id": "dahlia",
+      "reported_count": 24,
+      "parsed_count": 24
+    },
+    {
+      "series_id": "david",
+      "reported_count": 166,
+      "parsed_count": 166
+    },
+    {
+      "series_id": "dorothea",
+      "reported_count": 900,
+      "parsed_count": 900
+    },
+    {
+      "series_id": "ed",
+      "reported_count": 143,
+      "parsed_count": 143
+    },
+    {
+      "series_id": "edna",
+      "reported_count": 19,
+      "parsed_count": 19
+    },
+    {
+      "series_id": "elizabeth",
+      "reported_count": 1707,
+      "parsed_count": 1707
+    },
+    {
+      "series_id": "emma",
+      "reported_count": 1221,
+      "parsed_count": 1221
+    },
+    {
+      "series_id": "emmas_husband",
+      "reported_count": 72,
+      "parsed_count": 72
+    },
+    {
+      "series_id": "esther",
+      "reported_count": 110,
+      "parsed_count": 110
+    },
+    {
+      "series_id": "german-f.de",
+      "reported_count": 397,
+      "parsed_count": 397
+    },
+    {
+      "series_id": "german-m.de",
+      "reported_count": 140,
+      "parsed_count": 140
+    },
+    {
+      "series_id": "hall_female",
+      "reported_count": 681,
+      "parsed_count": 681
+    },
+    {
+      "series_id": "hazel",
+      "reported_count": 188,
+      "parsed_count": 188
+    },
+    {
+      "series_id": "izzy",
+      "reported_count": 4329,
+      "parsed_count": 4329
+    },
+    {
+      "series_id": "izzy-all",
+      "reported_count": 4352,
+      "parsed_count": 4352
+    },
+    {
+      "series_id": "izzy0",
+      "reported_count": 23,
+      "parsed_count": 23
+    },
+    {
+      "series_id": "izzy12",
+      "reported_count": 52,
+      "parsed_count": 52
+    },
+    {
+      "series_id": "izzy13",
+      "reported_count": 167,
+      "parsed_count": 167
+    },
+    {
+      "series_id": "izzy14",
+      "reported_count": 249,
+      "parsed_count": 249
+    },
+    {
+      "series_id": "izzy15",
+      "reported_count": 539,
+      "parsed_count": 539
+    },
+    {
+      "series_id": "izzy16",
+      "reported_count": 845,
+      "parsed_count": 845
+    },
+    {
+      "series_id": "izzy17",
+      "reported_count": 741,
+      "parsed_count": 741
+    },
+    {
+      "series_id": "izzy18_21",
+      "reported_count": 1359,
+      "parsed_count": 1359
+    },
+    {
+      "series_id": "izzy22_25",
+      "reported_count": 377,
+      "parsed_count": 377
+    },
+    {
+      "series_id": "jasmine",
+      "reported_count": 625,
+      "parsed_count": 625
+    },
+    {
+      "series_id": "jasmine-all",
+      "reported_count": 664,
+      "parsed_count": 664
+    },
+    {
+      "series_id": "jasmine1",
+      "reported_count": 39,
+      "parsed_count": 39
+    },
+    {
+      "series_id": "jasmine2",
+      "reported_count": 268,
+      "parsed_count": 268
+    },
+    {
+      "series_id": "jasmine3",
+      "reported_count": 261,
+      "parsed_count": 261
+    },
+    {
+      "series_id": "jasmine4",
+      "reported_count": 96,
+      "parsed_count": 96
+    },
+    {
+      "series_id": "jeff",
+      "reported_count": 87,
+      "parsed_count": 87
+    },
+    {
+      "series_id": "joan",
+      "reported_count": 42,
+      "parsed_count": 42
+    },
+    {
+      "series_id": "kenneth",
+      "reported_count": 2022,
+      "parsed_count": 2021
+    },
+    {
+      "series_id": "lawrence",
+      "reported_count": 206,
+      "parsed_count": 206
+    },
+    {
+      "series_id": "mack",
+      "reported_count": 38,
+      "parsed_count": 38
+    },
+    {
+      "series_id": "madeline0-childhood",
+      "reported_count": 29,
+      "parsed_count": 29
+    },
+    {
+      "series_id": "madeline1-hs",
+      "reported_count": 98,
+      "parsed_count": 98
+    },
+    {
+      "series_id": "madeline2-dorms",
+      "reported_count": 186,
+      "parsed_count": 186
+    },
+    {
+      "series_id": "madeline3-offcampus",
+      "reported_count": 348,
+      "parsed_count": 348
+    },
+    {
+      "series_id": "madeline4-postgrad",
+      "reported_count": 294,
+      "parsed_count": 294
+    },
+    {
+      "series_id": "mark",
+      "reported_count": 23,
+      "parsed_count": 23
+    },
+    {
+      "series_id": "melissa",
+      "reported_count": 89,
+      "parsed_count": 89
+    },
+    {
+      "series_id": "melora",
+      "reported_count": 211,
+      "parsed_count": 211
+    },
+    {
+      "series_id": "melvin",
+      "reported_count": 128,
+      "parsed_count": 128
+    },
+    {
+      "series_id": "merri",
+      "reported_count": 315,
+      "parsed_count": 315
+    },
+    {
+      "series_id": "miami-home",
+      "reported_count": 171,
+      "parsed_count": 171
+    },
+    {
+      "series_id": "miami-lab",
+      "reported_count": 274,
+      "parsed_count": 274
+    },
+    {
+      "series_id": "midwest_teens-f",
+      "reported_count": 111,
+      "parsed_count": 111
+    },
+    {
+      "series_id": "midwest_teens-m",
+      "reported_count": 83,
+      "parsed_count": 83
+    },
+    {
+      "series_id": "nancy",
+      "reported_count": 44,
+      "parsed_count": 44
+    },
+    {
+      "series_id": "natural_scientist",
+      "reported_count": 234,
+      "parsed_count": 234
+    },
+    {
+      "series_id": "norman",
+      "reported_count": 1235,
+      "parsed_count": 1235
+    },
+    {
+      "series_id": "norms-f",
+      "reported_count": 490,
+      "parsed_count": 490
+    },
+    {
+      "series_id": "norms-m",
+      "reported_count": 491,
+      "parsed_count": 491
+    },
+    {
+      "series_id": "pegasus",
+      "reported_count": 1093,
+      "parsed_count": 1093
+    },
+    {
+      "series_id": "peru-f",
+      "reported_count": 382,
+      "parsed_count": 382
+    },
+    {
+      "series_id": "peru-m",
+      "reported_count": 384,
+      "parsed_count": 384
+    },
+    {
+      "series_id": "phil1",
+      "reported_count": 106,
+      "parsed_count": 106
+    },
+    {
+      "series_id": "phil2",
+      "reported_count": 220,
+      "parsed_count": 220
+    },
+    {
+      "series_id": "phil3",
+      "reported_count": 180,
+      "parsed_count": 180
+    },
+    {
+      "series_id": "physiologist",
+      "reported_count": 86,
+      "parsed_count": 86
+    },
+    {
+      "series_id": "ringo",
+      "reported_count": 16,
+      "parsed_count": 16
+    },
+    {
+      "series_id": "sally",
+      "reported_count": 249,
+      "parsed_count": 249
+    },
+    {
+      "series_id": "samantha",
+      "reported_count": 63,
+      "parsed_count": 63
+    },
+    {
+      "series_id": "seventh_graders",
+      "reported_count": 69,
+      "parsed_count": 69
+    },
+    {
+      "series_id": "toby",
+      "reported_count": 33,
+      "parsed_count": 33
+    },
+    {
+      "series_id": "tom",
+      "reported_count": 27,
+      "parsed_count": 27
+    },
+    {
+      "series_id": "ucsc_women",
+      "reported_count": 81,
+      "parsed_count": 81
+    },
+    {
+      "series_id": "van",
+      "reported_count": 192,
+      "parsed_count": 192
+    },
+    {
+      "series_id": "vickie",
+      "reported_count": 35,
+      "parsed_count": 35
+    },
+    {
+      "series_id": "vietnam_vet",
+      "reported_count": 98,
+      "parsed_count": 98
+    },
+    {
+      "series_id": "vietnam_vet2",
+      "reported_count": 32,
+      "parsed_count": 32
+    },
+    {
+      "series_id": "vietnam_vet3",
+      "reported_count": 463,
+      "parsed_count": 463
+    },
+    {
+      "series_id": "vonuslar.de",
+      "reported_count": 6100,
+      "parsed_count": 6094
+    },
+    {
+      "series_id": "wedding",
+      "reported_count": 65,
+      "parsed_count": 65
+    },
+    {
+      "series_id": "west_coast_teens",
+      "reported_count": 89,
+      "parsed_count": 89
+    },
+    {
+      "series_id": "zurich-f.de",
+      "reported_count": 164,
+      "parsed_count": 164
+    },
+    {
+      "series_id": "zurich-m.de",
+      "reported_count": 135,
+      "parsed_count": 135
+    }
+  ],
+  "files": {
+    "alta/dreams.html": "3d2940c3a6edec8066dbea9aa6242b2e2e52d9c7a96d8d47fd89c4da5abcd8c1",
+    "alta/info.html": "51b143731103dee5d5911946347efd7a92c67ebe60e22ec9e009bf391509aba2",
+    "alta/moreinfo.html": "d1a65e48653434b82b56182d7a8e700e6d2a7740ba51401e51df459735f3b84a",
+    "angie/dreams.html": "0f0428fe251d713e38c82ef8a101cfa59022f278aa28b0e73b88b12c57e8acd6",
+    "angie/info.html": "c9396656b01780b663cb7b309810f3cb8b2304f8431aca592dd49baacc48862c",
+    "angie/moreinfo.html": "cdbeed23b9ef5c57b5914e48af88c73fd567bbe59519b3acf0bbd160fbc75878",
+    "arlie/dreams.html": "04ea3974d27517bbd32b7930086d5d3c8a0812a2070c42957239af27d7f70f4f",
+    "arlie/info.html": "a7a6b88c04cd1083d421dd0d45d3dae2fd81784aaf4cf953981d8099df50a1ec",
+    "arlie/moreinfo.html": "ca8b79ff258d9f76039b86b2ec764dcf3d78914483b5ff0fe64820eeb1c02280",
+    "b/dreams.html": "e38021b6619fccd303cca0d608498e8841761b53c954094ebda1f9809a8ccc7c",
+    "b/info.html": "2e8a5d44fe3f8ad55ef11999539b521da6caca435fa9b47e4d8988db6f8131c6",
+    "b/moreinfo.html": "29ca67d1f3b9015129c0f6aa78bdab5c8b82ac71a4f2ef13e0c966fb613950b0",
+    "b-baseline/dreams.html": "bb73713f7d8ce42a6b1852cc314911c53d6f7ca194ba4ccaa10ee627e753aa5f",
+    "b-baseline/info.html": "baa151eb3a7df6d70cea33f0c6dd11662488e26a4c539b721ae941247f48718a",
+    "b-baseline/moreinfo.html": "daa8c940a90ad8a2f9b950949adec6220b9506ef142c9b83e4407b54ff850ec9",
+    "b2/dreams.html": "d3efd95a777ab232c176ab8f062578dba32208c26aee5d69b319bce06602fa79",
+    "b2/info.html": "81ee6dd0753502d77a50f5e8bf81512f6be7d3e60ba391ad61bcbaaefe08c78a",
+    "b2/moreinfo.html": "a77c3ad4edc55cd0eb24da7aee85d38b442eca7c79ef6315ebba05d0c6cd64c6",
+    "bay_area_girls_456/dreams.html": "537e15b2b31d66d98e674927a85707c4e71065e854a6d0f0f6a7f1db773a320e",
+    "bay_area_girls_456/info.html": "f0107d66b9c4dc15a183a526e12eed9b2d750e9e84c76a26c6a1db562ec3f54b",
+    "bay_area_girls_456/moreinfo.html": "84a28cd3a3b47181c54026f3398b57ceb3ca84555e102fb288f9d925ec169588",
+    "bay_area_girls_789/dreams.html": "883bba1d20b8d9030448282492aa9d38c7b0bff006b6fa80ac970b0f5f9c5b62",
+    "bay_area_girls_789/info.html": "06ff6471c932649f755b535c096535344fc461d54aa929edb8ede90f0ece76ff",
+    "bay_area_girls_789/moreinfo.html": "aa996007c89f0cc177c1ba446cafb1d2c582cbcbff0f731335c28dd50719e87f",
+    "bea1/dreams.html": "c31190e6a036f4f758823efe9547ee7a1b9c83247687d5a3e9fc724b85076bc4",
+    "bea1/info.html": "45060b46a2089ca61d3678b6e468449127992708f0275d6329c90454f52e7b56",
+    "bea1/moreinfo.html": "b8af9b0f10cf9bd5ada512678bb541be365754ea1b4de8eb7f6d8d270a5174ce",
+    "bea2/dreams.html": "52bfbb11385adf6a88de8cb90c5ff3dce38517fea9df06d96940cd8a8eff0f03",
+    "bea2/info.html": "589a2787c85230809f55ac648705f8da4bf71f9ab5120ae729b818da61cf94d8",
+    "bea2/moreinfo.html": "80245e9f4d69716cd033e0e7c5b7d657c014871f8ebe0e91055e1f44d3ee744d",
+    "betty/dreams.html": "558c40cdbadccef1969ae4643505d9bc2eb8fa77b39ee98f33c2697dfb9cafc6",
+    "betty/info.html": "71d8c3d429d005d1a76ee9c288ba178ee0c0b89b6fa0d968841b188b9c4589e4",
+    "betty/moreinfo.html": "4cde4a138036236c16347fbc8d106dd061837b63c9c87f7b162383997b0426c8",
+    "blind-f/dreams.html": "37b53f2744df0a315a9090c4ab6f6294432b0ba3634a33b4a088a0346720d281",
+    "blind-f/info.html": "9b144388bf6738763cb1bb568ca7105a89f2ccb3d72dd5b207d6d1b14fa631e6",
+    "blind-f/moreinfo.html": "5bf5714d7c0f76b4a60f554d9a3d3e23d88a328745ffe6ab8c277be3d1ef05dd",
+    "blind-m/dreams.html": "09883ab188807e5e8b62388fab3b5cf4d9c162b163852359ddb1e0711491a224",
+    "blind-m/info.html": "12db00014cdaf8046af24e70bf29833683f8942fa38572c8e500a22188299e87",
+    "blind-m/moreinfo.html": "f5f26a3d8e0308d7c9c28220891e9ba6f448b6d492266ca76044481049fad2c7",
+    "bosnak/dreams.html": "6a7ecb0af0f27b282afa40d29e4c5b91ca9c729ffddb9fb221e6caf3b20ae685",
+    "bosnak/info.html": "048eb3fd3d1b3c10f712e50720a7fdbbe7d852d7b4e148aae03654b4aeac067a",
+    "bosnak/moreinfo.html": "f9a8e330b98b4c1dc46983cd38b5bad64fe0668fe2d7d6e1ecd1686cf77f0fce",
+    "chris/dreams.html": "77762439f6ec87f6e5d41c4b946a1dd1c86acea53371f6ee08e5e87248e94c0a",
+    "chris/info.html": "80afebb0f4208c60df2de8562cadd0075d9e709f15403d5e8fd95911ebf3aa7f",
+    "chris/moreinfo.html": "d9205b9cab3e3872f33c0e4b0027137fc7916974d10fa28184c06731594c15e3",
+    "chuck/dreams.html": "ca96e3f221c4772109a37a4e8f21effed4b61a1ffd90b3d1c0a3634655354441",
+    "chuck/info.html": "547bead52a75c79722e20f12b6709284261ffd4c62c1c98523f6f8d13c897123",
+    "chuck/moreinfo.html": "f83ed90361c745b8682ea8847e728d7b54f4d4d3a5fccb370391c75f9daee6d5",
+    "cicogna/dreams.html": "f459bd116ccdf57e0170e00291824afb9f82c45a819e81983ae50aa982f4be18",
+    "cicogna/info.html": "0254d5d7e6f3e85766f53f61737e2dcf61056fd164f2362a6bebbf812cc33618",
+    "cicogna/moreinfo.html": "908c1c00742e502b608806e48c8fb7ddbbbf8b7dc2a230497b5431c3dac10e5e",
+    "college-f/dreams.html": "34bba8e65e0da717567956eb4afcf513e9b047f063e3a7a6a5a7c61777b5f882",
+    "college-f/info.html": "7e85d34a1be12207548308fe6b9b78a6389575bc911c6dda476144fff2d80d16",
+    "college-f/moreinfo.html": "379f80ffd4aea191a492b9b0841547d96fab74087a4cacc7bd5d04e4a67e17bd",
+    "college-m/dreams.html": "0d779316fe0575e1fa6cd6cc6ad42ba84458c0607e98724b22d7a1b20bc5a1de",
+    "college-m/info.html": "12dfbe2df0e13c234a3ab3c5080a20de5ca2fa8b8f73fbbcc016a71062077d73",
+    "college-m/moreinfo.html": "752efe59396fa0147b1f3f69cbffce901db27b36ed3a3b286ae2dec653edb79c",
+    "dahlia/dreams.html": "12553e15d47b8c7fa73ad9ec42b869f0d67fd39a75301663846ac2ece00fc500",
+    "dahlia/info.html": "b8a0361b7931ddef4ad2b167a6a8f404d09cf6f3f7d0c92f7c32123ecd5831ea",
+    "dahlia/moreinfo.html": "11271e1c1ab201a9f5007f20ba9242092cf94c3b70b49b8b49203ee872b30397",
+    "david/dreams.html": "adbf6a7e58323314147437656c38fe96343e78cb0775a21c094088639814d252",
+    "david/info.html": "f0209968051b18c50484187f7ab3b99cc58e9f77434838f07233401255f73baf",
+    "david/moreinfo.html": "f905467da049d15c8726bf0fd94589636e4d74b1b54a06a5f431605961c65f4c",
+    "dorothea/dreams.html": "5cfba5f6fe3b49f610e73d9ae0516c70c69fc3c1fb566eee4a666f7aaa3d18d6",
+    "dorothea/info.html": "75d7f5e31c844bbddb9d56688920333e463f73a4d6b03850a1332423c2ca4526",
+    "dorothea/moreinfo.html": "1cc4f083953789a4e8959fa0c6616b967c2187bea193b3ffd184f8e3bc24142e",
+    "ed/dreams.html": "f0a95d15ba9d4e687e9f623e57f50529cdf65a23d353c9d27d9a4d86a66b9662",
+    "ed/info.html": "716dc6c2e34e0574cc1a516266576fcdcfdd663b4b26b94743557bd11a39cacd",
+    "ed/moreinfo.html": "ec97404a3fab07897d7875734f63a08b18970f54ce7b7bc5355938dedc3edd93",
+    "edna/dreams.html": "75f4e0a32212e7a350d7895834db5688346a3511e3a1165d34cd4ce28467f23a",
+    "edna/info.html": "df856038912ad2efa3630cf05d0eb61f623e9541a3596269af67f28c9b7cc048",
+    "edna/moreinfo.html": "6a6c4732409c3ea35f52d8082ac972e9f5d720549def982f228a4482190854c0",
+    "elizabeth/dreams.html": "39690a89bd82dc888eedff647d48f13642143fa4f92595075220b81ff4aca573",
+    "elizabeth/info.html": "b1607b6e639fbadcce8692a1fa4701322c38c71041ef9c4cce768dcff2ddd302",
+    "elizabeth/moreinfo.html": "b2802cb968d4fd1154ee88ba7a9e46c9d1f5e53ea6d31227ff2360aee62d084d",
+    "emma/dreams.html": "34c90bab75dada4f643493e5c849f01a9cf522268c9b7d74319d22e9293e6db3",
+    "emma/info.html": "3b41f56fa563a937ea66b03eb95df30ef075e3f5775f80d4cf197a4d50fb353c",
+    "emma/moreinfo.html": "533676558707637e473f2b08b147c5a22c715a6530d5bc5ef5604ff6a8ff99ff",
+    "emmas_husband/dreams.html": "3769c9920da6ae7cb8917d9261a15a3f5cc02e19e4bfe2cbe4d6d94c9f407232",
+    "emmas_husband/info.html": "df39d001474da148534ec3f7bde89ecf0cdea978412315b93c782c918a14970e",
+    "emmas_husband/moreinfo.html": "1decdaea44a36595d867113645f1c6272582cdae226f69195aecae8f7f6032a5",
+    "esther/dreams.html": "0782015f6b787e96195e8e427ead44c68f85927f5343ce5ab30b68b8359c53b5",
+    "esther/info.html": "18c17f9003035a4d856d77dbb72f2d255765a9e4475d53065975de10f34d325e",
+    "esther/moreinfo.html": "ac994f54f80e394b4e4c5063f6e430aed6ec2c602fc16cd42850c610e69c7ed0",
+    "german-f.de/dreams.html": "7969e295b16a4679387a5e3a8d6cd69f4a9a8fefa413d7d622e927f1425ffcb8",
+    "german-f.de/info.html": "38b05223b5830438c6b9429e715e61644c9b34623019da3030e20188254b370a",
+    "german-f.de/moreinfo.html": "ed4b8738983e52dc33681e7365e3ea6cfe077ef25d937f5a0dcbe1680ae24970",
+    "german-m.de/dreams.html": "a1c43aa7a4aa2a6a375924b7d73e2724dc98643784764662df284ed9721cefc8",
+    "german-m.de/info.html": "0eab68361a302a89a42073d9241c28e07656c76e8657c5cc3afa9d4be7889d3b",
+    "german-m.de/moreinfo.html": "d5d3dc62c687c50dc811c4be271b90ecd1eddd720d01884b9b3044c51be24aec",
+    "grid.html": "32b8d4219d43891d97a5c30cb2234a4c0f5ee3a7d672c63175b66661623236c9",
+    "hall_female/dreams.html": "a88be4150935c3c5f667932964e40031a158fc8822befc0c7c0e79014753fdc5",
+    "hall_female/info.html": "2953268342f99cd56f9ec66c36241d1bc4592fa1cdd8802902785d7e96c541a0",
+    "hall_female/moreinfo.html": "1de4d75bb4ea6af6e5754261e199e214ed062ac9f834b53377eb4e005ec84ba8",
+    "hazel/dreams.html": "23789d9dd324540ed1971f1f3c1572533484989fe3732b44f890c653360b1974",
+    "hazel/info.html": "607d38093ab495269db03d428ceeb87429ea7403e564744fc564c74c470afdcd",
+    "hazel/moreinfo.html": "7b0782b0813d5409b5eab09c9966cc7b587c572554e0aa3d292fa5c8b85b2afc",
+    "izzy/dreams.html": "0df09b4f76eb99e65df545f46e3008e13a03c346d64d3da5f87e9c44a7c6b642",
+    "izzy/info.html": "f1112f361dd5b33d37f0cd27f163785eabe1e6c7dd12427a6415ceeb2c6ea7af",
+    "izzy/moreinfo.html": "99ea58b135a0bf0bf1e0908cf213296e8998ec461436ed360289dffcbfbcf428",
+    "izzy-all/dreams.html": "0e48bbaf88c6a244c36483a7da37cfb33a9ac16214e293ab96baab1d3eb17b58",
+    "izzy-all/info.html": "7d89727c4cf07888c64a3a951baf30a6d29d18865ec1e4e0a2b1239d5920c8fb",
+    "izzy-all/moreinfo.html": "51c140d4d425d40718797ffdc40fdb5855aadac9c939591e7210ff02ad279a86",
+    "izzy0/dreams.html": "47da9da4e41d3b366caac1885ace4bb88a0dec5aed37383d5ab9bc7ea8c4258f",
+    "izzy0/info.html": "c9316f49c147ccad7fabbf3750940418c026cb16161b72434e97cbca20bd6f77",
+    "izzy0/moreinfo.html": "97a883f5c0ff7505a8fd79be2275f18c379c6834153ef45918c2a4719707cda0",
+    "izzy12/dreams.html": "1538bd0c782c079d40679d451b2200fdfc21f715b67c773dc47b6ad0431c4157",
+    "izzy12/info.html": "df0dfdc9315d98b9b16708f00d0a2c0db069d35f8d97decc010c6ea6c420bd59",
+    "izzy12/moreinfo.html": "c6b6d8e0713c82b212e4214d14b37cb15f2015c314346bd16abd94bd36a35afc",
+    "izzy13/dreams.html": "cf92d8d9b66724ed8379dfc11971b6db15e6eedf0a01b23579e560088a7b6633",
+    "izzy13/info.html": "c0dc60cfea272c7b8011e0a059f28467ba07bb3772a0b9372bec2b4a67dde114",
+    "izzy13/moreinfo.html": "b94c702cc0f7e89acccb63722eda21e4485a19884c5bc68769355d4bb72e44d3",
+    "izzy14/dreams.html": "38eee70d699ca911dc74f6de0dfdef060b216715b204af1da67d0b46574cebba",
+    "izzy14/info.html": "a32dfb432e50dee805917f1240db6f35be2133c0b0c28453a408d9fab8a0e124",
+    "izzy14/moreinfo.html": "4258f9be7f78835514886fe466e85626f6bca94fcf03633ef321faae9d49e0ab",
+    "izzy15/dreams.html": "57bd30a6200aa7011e981edf605e2e3adfc4f52a22ebc5ec7909dfe11061273e",
+    "izzy15/info.html": "41f5957095e18f116d3e4f8a4470cd910984c4c92305277acbc22eae81dd52f5",
+    "izzy15/moreinfo.html": "6ff24c0eb19df2ef8fb322cbb365dd50a4d6e74b9789418f065e96b22e0b74b5",
+    "izzy16/dreams.html": "e96cde5b9461edc1d3daa68f601cf3640eef01895b5c8597fa58d108d484d2e3",
+    "izzy16/info.html": "d8bd79a8209145b4d7435a597fdbdfc794ca96515fe31a72ae5807b689b14a4c",
+    "izzy16/moreinfo.html": "0a863607dfc4bcca64c21b5466f2fe374faba01782a1304a1bf83f3310df40fb",
+    "izzy17/dreams.html": "53cca2e58f5aee988086d7de442e2b23f87495df06cd0f754335ee08b94f03bd",
+    "izzy17/info.html": "818747642dda991eabe855f5d76ab9c2d0595ee5c9772883127dc16045c0d8e2",
+    "izzy17/moreinfo.html": "c85258807f74a2f3336fc00b57648ba912f50b3e2f06f5460dcfa664eec2bb6b",
+    "izzy18_21/dreams.html": "8a89deae5bd6f7b811fec1967d765215abea0c752c55f65d50f149a370b3a8e5",
+    "izzy18_21/info.html": "cfc034d2ad28be6c95fe3159e537f4860af7a5931d710e19746e355af3fde882",
+    "izzy18_21/moreinfo.html": "67cc3b1b5ae63e337ffd9d2f45dd0beee1454dbe35cb45b0a1c03e8d5e3544d9",
+    "izzy22_25/dreams.html": "6935288cceb3239dc89d5ee1d4ad994a1bc0fc2e4a451a1df29ed49d9d0f54ca",
+    "izzy22_25/info.html": "54b40eab47209bd9f1e946364e3fbd421bd78edde2c571827a4ab6f810ff4ac5",
+    "izzy22_25/moreinfo.html": "cf0600a9475ac595274a6c3aeff96620a83bce26e93fef788e27671e12db8779",
+    "jasmine/dreams.html": "5a618a3f7e4baadeb18a1c9d81aed1753baeeac8ffa1cdc2470d0b913f3f01db",
+    "jasmine/info.html": "67a14ea5f4139705d41dcde13ce25af63afcfe429122af414f452134502cac26",
+    "jasmine/moreinfo.html": "17b76b18cec25e1e7494087f031b3d27d8ae9e84a9aacd5103ecc2040e45e1a4",
+    "jasmine-all/dreams.html": "a43078a8b16affcb2be71895aefb125b9b809f938838c7ad3d303982bb9abcdc",
+    "jasmine-all/info.html": "0f291338caba97dcf4a70005c85e7892b015ffe40fb7cce29ae3ac02040a3bbf",
+    "jasmine-all/moreinfo.html": "3736365abc88e609d9610aec6d6ffbb6b82712d6e6ec93e2234d7777dbcad63d",
+    "jasmine1/dreams.html": "501f4ae745358b6bfc199e6dba291d19eda3db8e1e8923b6a8e49d4ff5877952",
+    "jasmine1/info.html": "44cc11d0a03b0753dbb91ad01e9481dc32b905230c6b846f98e52f6f3b6b4a8e",
+    "jasmine1/moreinfo.html": "104b68d993d84370b16f9cbd772d7d178e469421f089f7635557feceb41971b6",
+    "jasmine2/dreams.html": "aa5d68722b98809fad5a5969f3c089d49658a8c42050e48e371bb87573754233",
+    "jasmine2/info.html": "f758fd37ee2772b530fde2952a0832418cc7e1b2f6164685a8428cd88121c784",
+    "jasmine2/moreinfo.html": "dc99902f372102e5f21b2b4efda3ced10763261d77abf64ca6c82086e7910056",
+    "jasmine3/dreams.html": "983dc5f814b8030d000c26f30e62f26af63ee8f5dac9abcc5f15ee8c157820f1",
+    "jasmine3/info.html": "08cd2fe20a05cf6262245474de66bedad4a0653aaa06b48d192cb453078f253b",
+    "jasmine3/moreinfo.html": "1a887234e86082064d5c5c80684b0ec0cf475ff911bb397198c9155a3f92c1f7",
+    "jasmine4/dreams.html": "6323350f785567ceeb0dda00aad69c88db4b9d9899bb74a3b2e6f57c6d4eeb30",
+    "jasmine4/info.html": "5a81227e9eff7abb9cf14eaccb0727b96cb861e87d798370a3b3a5179078a708",
+    "jasmine4/moreinfo.html": "37757fd6607648067a7b29e8473f5c52d2393e9b6f0e6df826a3d01fba308585",
+    "jeff/dreams.html": "b24f661f1db4f89ea722e55d61ebbab4f38d0f3815f974e6c8d420482108df5b",
+    "jeff/info.html": "9dfcad9b77abdd5c3382b34002eca7f987c4eae2de1f53139591cd465aefbe59",
+    "jeff/moreinfo.html": "21a49c48c88241e493c98d905edad3e44a0340471c4fc6c3b5e932f8d3d49dce",
+    "joan/dreams.html": "80d97e41ee2338655a1cc29856ecc0d49df3eb8359d26fe76fc31092f9087da5",
+    "joan/info.html": "d85d29aa5fca778990ddb1465a6f45079af823f5c86024151df274afdd3edca5",
+    "joan/moreinfo.html": "5e8e91a4a1365225c327b05b9961c6d97f07f8168588f3e79d76d7642e7080fd",
+    "kenneth/dreams.html": "5bfe23283a036d0f872f4ed688f9bdb4dc2493c4cf92ca9344a988b6e81f1daa",
+    "kenneth/info.html": "02ca2587e68c2dfbbac6acc3157c5fc3101d0669331c792087327affd5c21619",
+    "kenneth/moreinfo.html": "132ac15a19e0160617c1713995a9f226c77b888b9e77290fc42cb5c87efcb336",
+    "lawrence/dreams.html": "bb1c02f33e5631a2892b92e51becc01117fe4894179e28c0bb734d310a36e430",
+    "lawrence/info.html": "2d34c37433a62dfeb89bd02639f7cd51a924bbd48206a2fb14954a5e61d2a48c",
+    "lawrence/moreinfo.html": "4e3d3e77eeff97e6efb25b441fd9f68f6ca7e4eaa485504243580e46a4721a00",
+    "mack/dreams.html": "930bcd73ec5fd925e15108918ae47db2af24f3c7cfc5bc5098f83ce77f56307f",
+    "mack/info.html": "d1de1102a386283cf669f5438e8523bcc181c9308c83905ed73594bca26e933c",
+    "mack/moreinfo.html": "3bdad58f237db342f271d95926381ce515c5f20bf330985643856a3c7a767d80",
+    "madeline0-childhood/dreams.html": "8e06b067fd1eb4cadb9c50fb34e2843c2f4cee5a22d302540004f021cad02d7a",
+    "madeline0-childhood/info.html": "30080fe3ab4b26a0db97c60f28842614fa2164258e5759fff494f057bbbf95f6",
+    "madeline0-childhood/moreinfo.html": "2537d1a388b88cb0fa40cbad603b96eb59075e08511b2532805735f32883b88c",
+    "madeline1-hs/dreams.html": "34e1b8c75e2628f9d76bede16ccf40d7ae7965045de2dd68aca04ba83175d794",
+    "madeline1-hs/info.html": "ce34b35484585746507b2ab3791123253e7115b0478b350f8fc99e23126db744",
+    "madeline1-hs/moreinfo.html": "dca23c45f728f3a17d3446f38ad61ca045df1e4e09ba7053e3d4899dee0621f4",
+    "madeline2-dorms/dreams.html": "58b6c1c41bfab306ac24bf0e6bdfcc504cd7c6820ea0575c927689df7a65a05f",
+    "madeline2-dorms/info.html": "ea862edc9ad91044e2824a704f407be58d2012ad8e80b5a522298964e8197a34",
+    "madeline2-dorms/moreinfo.html": "45d060aaad7a72280d18cafa3030131e4bb049fc284efb519606184520fc3a5c",
+    "madeline3-offcampus/dreams.html": "69a36371403d76ada3aee000b0cf27cf40fdb43f4361051884dc11ff06b54f2a",
+    "madeline3-offcampus/info.html": "8ff498dc290b13425011497be88025016da0630614132a3518ad62f5c34a0a5d",
+    "madeline3-offcampus/moreinfo.html": "b79f543aab646cd079b8afef939839473320b84f8375a53f1b801a14f922e864",
+    "madeline4-postgrad/dreams.html": "ee5e7e760d32a2ad1ff5ce4ee41ac343de1819255656fe613a1e1fbcf6a3a18f",
+    "madeline4-postgrad/info.html": "d4a1b20e5a38611ef574fd2de9d3246f2a130b4420519568acc121536ae5fd19",
+    "madeline4-postgrad/moreinfo.html": "de869ed02f6ae9e1f34192afdf37a18ef0ab5c1d341ee5f9ee5554d6ab4cd738",
+    "mark/dreams.html": "d816f853aa1679a5a69e02a0cc5d5773301f0bf6735223ae444c9f6ba5e2b445",
+    "mark/info.html": "d5de9119acdbb4a81632ebaa82b227e7fbc8dec51e4550190ddddf4af0864dbf",
+    "mark/moreinfo.html": "cc92c5e3041773d493c6fed13cea4820a06a25f143de4d309c565ff1a4cad5cb",
+    "melissa/dreams.html": "7da57743659208c3a0b17360f2e53c37c28fa1b37a9633eb400b3ff6b34b901e",
+    "melissa/info.html": "38f1a79b66c6d2aa7e94f1b6f8c26cb01bf921ee9325bb748b4881b8dc324efc",
+    "melissa/moreinfo.html": "b07c90f6c23bc66ce816b0b548229e6e7d354d6f1ecd9fe462061f42080bee59",
+    "melora/dreams.html": "46d58ff898818d663f7ac411ffa909ed6a270e4bdc151d86eda263fba8eb8d02",
+    "melora/info.html": "1e19ab073d62a132918a3168b67b8f96bc1e7086a299bcd8d10990fbd32324a2",
+    "melora/moreinfo.html": "486d9c4691dd3fc253020d4849ac3f64a079b0915bb56388637f33553be035d5",
+    "melvin/dreams.html": "90f9d60d80026f896f4418399e3c77cbd4b71a1c7c38c4dcf8d9366a1bf82fd6",
+    "melvin/info.html": "7114dbdb2b2596418bbdfa7816ba594b84d13daf389a3fd97cda1d3204405d4c",
+    "melvin/moreinfo.html": "fffb0a182cd0cfbb19ae1283a2747545093cddc22d860441d9c1737eec588bc3",
+    "merri/dreams.html": "5229b9fe383a85a4e8071659f58b26298f3f84d9fc1c3210c975d753e7922451",
+    "merri/info.html": "1412ef6928bf2fc023eb31d72bc644c6d89c3a112a013ea0e08367406e47b609",
+    "merri/moreinfo.html": "6e1c6f3881760da056b7f7681ced17d6e3604dc9018367f9cfeaff43adc69f3d",
+    "miami-home/dreams.html": "e3c81677ec37786b113317f7fd298fa60e87ad9c4ab3782db4511e7ebf716d57",
+    "miami-home/info.html": "1ed00d9274753e276030035eb6e00bbc5325f4535855bffc6fed3c1661550a4d",
+    "miami-home/moreinfo.html": "02eec535d225198e9f48c13f179f1bc9a1630e5edeec4285343bf3eb68a80263",
+    "miami-lab/dreams.html": "c342b43e62b64feb562092fc3308968f4d8312252bdf1a5fd33b6b6ea7fc37eb",
+    "miami-lab/info.html": "f7a619178c73968cba67a4613be8f0ebaf6b68d1a2719e71b203c4e9a6fe86ea",
+    "miami-lab/moreinfo.html": "f42e4d2376839f61fdc070009f14a544ad6e94567496a7b94833a8cfbdd916d1",
+    "midwest_teens-f/dreams.html": "708debcb709b2e5750cf51dd068eaa463d0a9fc94e4c07fcab353401329e58a9",
+    "midwest_teens-f/info.html": "428067fc53eca09583cc1b13153b398bb120e6393a297716c8117a63e7a7b882",
+    "midwest_teens-f/moreinfo.html": "e18a29f3c8daee1d190b778b71b82699752edb30dc4ccf8fff4cc7c5811aa7da",
+    "midwest_teens-m/dreams.html": "805f1b9acb97d5eb29a18c39b506287bfb1b037ae716a6c6a970b2573aabac14",
+    "midwest_teens-m/info.html": "a9375c5bbf7a1d8844779540b2bc5fa3bdddd0a89e60e43981c27a6aa3cf76b5",
+    "midwest_teens-m/moreinfo.html": "8503d149ff3b9027bbe6a7b5c6342af859f43aac3607ebed2f05189dcddf7f5f",
+    "nancy/dreams.html": "ed72b2dfe9cd886e79f69d5e827a7f69d325811cdbe3244ee1fcceca5f1979c3",
+    "nancy/info.html": "6da414bed565013aaf89f48c019ac03ce1d999c6d988241078ecb85a9735a6b4",
+    "nancy/moreinfo.html": "4991dc6b1f2976e9459304678a9ba39ba0c38f3b2fd2526d23d74d3db94537e7",
+    "natural_scientist/dreams.html": "739b2b046c613e9542816b13e906a0a5c2ef3624c44194d804d790fa1f8962e5",
+    "natural_scientist/info.html": "9961a648444945ff1a08378d6796f3c9b288ad68f5913783eb7edb9a6c708f43",
+    "natural_scientist/moreinfo.html": "d3ecfe1e6ea29750c09ed3c1fe8a19f6bbde0328add5aa1d2ecab4dfacfc851f",
+    "norman/dreams.html": "480e0b43642674996e4cfa581ff77b92feca46712e7f29cb338c04cd64b74776",
+    "norman/info.html": "6db6360b400bbeb877fe82caa17eef78c664cf751791cf6959ae588b25da71d1",
+    "norman/moreinfo.html": "d691c8a2582beee9a888fc402027b08305604dce462ee721120e73cb5b5d91dd",
+    "norms-f/dreams.html": "d10a22cdc6df519b0a31e65975ad3c57aa4fda4d3b6b253425623a6e5572878f",
+    "norms-f/info.html": "7945ad3aebd27328faf2e132b5dcd38d43071da692de049b4961729939cde77b",
+    "norms-f/moreinfo.html": "de4dc3ba34a25f592a4dbac066622576e248467cbf9fe471e6d810cf394fda88",
+    "norms-m/dreams.html": "6eae2a0460850069755adb010e8e670811adb330bfce58ea3e0e884c1794329a",
+    "norms-m/info.html": "b2ed9ff2cc9d3d7e43af47b3b96b5b09a8d2bb769fbdfc95263d17aba3b9d0f9",
+    "norms-m/moreinfo.html": "e6ec462b252f570d8fcb1c875eba458845c1c6b41ece28d88700f48a691e1ca3",
+    "pegasus/dreams.html": "fe9f34d768269bf81700c7ce6e0b64a19a88a8925dff3a51dc6f1d97522c2610",
+    "pegasus/info.html": "5d04bb4c67fd7eb9611e4fe93df4c43d5c43600588ebdd321cba56c18930d4ac",
+    "pegasus/moreinfo.html": "079f11a351b59ab5db91a14165961872ad3af1dd07d834ea5b09ebf06c0389fe",
+    "peru-f/dreams.html": "0200aa8ec844190d06890499b6c881d18afa11f8f8da560dd25b4d932a40137e",
+    "peru-f/info.html": "861ba04a5b2dba5ff1804eb365446e904a66eb4dded0329f0f5770f960afb97e",
+    "peru-f/moreinfo.html": "d06b56ceee93cb426087b1e1c6d7a1a6cae106182349cba1f12a5f3a7aae8194",
+    "peru-m/dreams.html": "8fc538f47a929403571cbf22ccee4448d5446537b14b708efa9aac6e8494431b",
+    "peru-m/info.html": "975e0b45ec4651f9228ed7ce63670ec65854bd25864de37edc18b4b5c40ae3fb",
+    "peru-m/moreinfo.html": "efe6a7772d7d591c9e9f44b62d4c56602a331ef2a48ac0f8362dd5a68a838998",
+    "phil1/dreams.html": "bcf4b29cb67085fe576e4cd6b87e9fde91b307f2c3ab48a1bde2ba811b3da1ca",
+    "phil1/info.html": "124a219ea94ff9ef1ef808d4e38cf7ad37f49cc42227b595f781d063de3a87e6",
+    "phil1/moreinfo.html": "1255bdf1cff683dea6dbde4403788221ba4c6f12d1c6dae7f02e7726d5942b36",
+    "phil2/dreams.html": "d71db89e5b094d278a9e63245fa05cd1c729852795fda8708a133ece029ee39d",
+    "phil2/info.html": "6fa0bceea84802436639ddacc0847a3f3cb0465f4bbfca1e89c7ba7999b613f2",
+    "phil2/moreinfo.html": "0c0d6d8d057ce322146fbc38fa849eec0937b1d629b8ebd0b8999f7a652d7ff0",
+    "phil3/dreams.html": "0ed95e4df9beb11771152e82bc7d4cdcf46f9a450e32e9cd6da462021c5bbb86",
+    "phil3/info.html": "64158be99e06550ce9d28877173d95b2d79a8974f47c1b8d1abae3357c051863",
+    "phil3/moreinfo.html": "6f361203ddddd8f4ad004ed728273e3fea7d1628eb2ef1c171f8a9634c38e8e5",
+    "physiologist/dreams.html": "43cc43fe20b674c55a5b9b0f444700fe66f7a1e4fd66ab7cd7057050445c8ed8",
+    "physiologist/info.html": "0514a28a9c0cf15e7cd9c74f535a6907048acb54d5bce8f2d12804cac0e5ba54",
+    "physiologist/moreinfo.html": "09f24c0c0f35fa8da1cdc768aef0bfa1250937e1ef6628e6b7691b42eaed1c63",
+    "ringo/dreams.html": "e35f8ddaaf90738b04031d749c9f6ca07ef205e4c5eabe8d9a2dd9e31c8f3a55",
+    "ringo/info.html": "8527cf96b90ae5feffec5fd1d2aaf17bff5bfa319e54d717b273c967e81491fc",
+    "ringo/moreinfo.html": "4368fb06799890c82e57f2f3819fa48f153109eb6337e041e90b61cd7999eb43",
+    "sally/dreams.html": "1685ceff7892c1047bb5a15025970b6cfabc8a53bb95e9fa448a1856529dba68",
+    "sally/info.html": "1e1419d690ef964aa72cea6d53cc0112f353821ef503e1b409b4eff34a918e20",
+    "sally/moreinfo.html": "877e72344f52a886bb552f6405b44431abf9d4ee1acaeff3b589528f16f48e70",
+    "samantha/dreams.html": "8f612355c2b244d187246cc1d247e7cb2ef3054b756811b34056a30b3a0fdcac",
+    "samantha/info.html": "b67a54ac85d67c1a63912c72fd789fbe9840a36e2b624ec168cf45cc81f21bf6",
+    "samantha/moreinfo.html": "1c4d3f7929f6497e0f968c27488f429f45b749179139f463ec13cc9c19619735",
+    "seventh_graders/dreams.html": "5a0b1b493bc39b62ecd8507aae2d7ac67cf9591cfe6c64a0b8c582f9c383e560",
+    "seventh_graders/info.html": "87aa34ac46a1dacd32bc6682473d379c6f965b854e867535968387859d2d531e",
+    "seventh_graders/moreinfo.html": "2174b11c411c850e5f04d029627e3c882c620094134ed3e1ce9718711f3a0706",
+    "toby/dreams.html": "372b9d61959ff712e69b9c260a68dbdae8106f9456816450d34196c100877e54",
+    "toby/info.html": "36782bff30f5ff6fcfe7f318a3f0018b5498c3666a4deb4126497e4eb7641d4f",
+    "toby/moreinfo.html": "2a624fec5b7703db986ea2310a1caa945576007256d62f15620e122b387a6c20",
+    "tom/dreams.html": "10346d8698e5169c71abd4aed1623922a6d506bddf425fb35562a99f6a39d7ef",
+    "tom/info.html": "35db0f0e203ce02491af0102df6dc6deca912655a840d9ed4245270846700114",
+    "tom/moreinfo.html": "bc30e6fd962d80f19a0c5d4e8d3852a3ab8ecd4e5841cf9cb85174cd07450a3c",
+    "ucsc_women/dreams.html": "1f6fde6d153f96ff16b9e5cf010fa449b27f6a1cf77d7c422f3f873eeb557b26",
+    "ucsc_women/info.html": "c387f72d2a70a532f609f25867a4c3aa09f587fe0f816059a20f4830f1c8e67f",
+    "ucsc_women/moreinfo.html": "7e7581b30b33002908f9d7ee81a7f3442abfa8fff87a728cc2b5717fbebea26a",
+    "van/dreams.html": "13397bd5922db6fc583c08d4fd9ef6c43979d24b1cfa1660f66fba29c4ae1785",
+    "van/info.html": "b80c24ec7dc756b78b9ee082a8e708d679af57a688489d0b1204e39ff694553e",
+    "van/moreinfo.html": "5bc40572f5a445ad1e5df34d260d902c4db041346eaec2a0f08551aeb43b1b32",
+    "vickie/dreams.html": "fd82d67201c71c57cc29916b51321ce72841cdd94f0d439c48109946144bdbb4",
+    "vickie/info.html": "d394ad11abdf49c72d0c23119c648bebab2ec5ccd35e96b458efa7ec4210aa15",
+    "vickie/moreinfo.html": "e24dc0038fe113fb127bf284dcfbd5086cad96381b0c431a9ae7752045c5d843",
+    "vietnam_vet/dreams.html": "5207e0abb01b014df6e60602d18ba2b3d80097d5717acde9a2a43e7beda7cfb4",
+    "vietnam_vet/info.html": "43c87dc1fc3ddeb83e770f772076cfb55b7ec4704985d4caa8ebf2f6dd6d5a5a",
+    "vietnam_vet/moreinfo.html": "bfb33524c86facd400be6483a2d1dfcbfcb8fc38828cc85c303f28c85457a839",
+    "vietnam_vet2/dreams.html": "e1b62cc326066d7a9f69f75cbb975861b1d6bcf1c78034b63699eb91d187fe82",
+    "vietnam_vet2/info.html": "e1833f9a8ca7689884c0e01a602300603ab4326db76b447b221ba943bc9d42d9",
+    "vietnam_vet2/moreinfo.html": "71655640d7e87a699d3d1fbedd857ab74f95ce00f251ea56350e3f73454a2b3e",
+    "vietnam_vet3/dreams.html": "3503ae7e609c4caf9628e102616ce31c22a408bcdeee360cd01750ca95fc790a",
+    "vietnam_vet3/info.html": "746b59006dc709f424cae833e4d702d053e0a86b2d71f67fbe4fa4ac0782d025",
+    "vietnam_vet3/moreinfo.html": "8e097b1331d085ceee50106d7d458750155104928434643a99e269b9251c6ae7",
+    "vonuslar.de/dreams.html": "d6468e3533fc404fe9b3e16b6e1897f6f875b15ed1d76a2e41f5b1f2e9816d80",
+    "vonuslar.de/info.html": "c068e4455e89c82ff8d22f51a9423ce4259b050a0d9b32059b1307f8da1822b8",
+    "vonuslar.de/moreinfo.html": "dbc9b80ed692e15e8ca06b4c9c4a1bc37e5c0aa608ae98145864e2074200e019",
+    "wedding/dreams.html": "ca15b2862f6c8881e9e971f112d3ba000648928b06a181568a4428d5ec83633b",
+    "wedding/info.html": "6cf4f9f1b73f0d58c3355cf2bc68ba10c4322276b24a740b988793243340b80d",
+    "wedding/moreinfo.html": "4ed39e345e46ed7e00b9e1b58766d750ae8239c3e846fe4de8771a41b4267119",
+    "west_coast_teens/dreams.html": "ba1b782d39b2f96de91ed563db5f70616f842824dced9709cc2ce73fa768129e",
+    "west_coast_teens/info.html": "f0faf2530e1514d8cc0dd2ddcc8fb370dea9afe26e2b88303d070585bc372311",
+    "west_coast_teens/moreinfo.html": "97b6f06ccb63935a8d08974a871473163ac284ab5d88eab694c6d86d35a1bb3b",
+    "zurich-f.de/dreams.html": "8a0afd17f8f9966630e1654210523f78569bed2c95af4ceaba19a1f19c637abb",
+    "zurich-f.de/info.html": "987f5ff27f8ed19fc79271c8afbc559cb37ba2665e93995f9f07967a5f060cb3",
+    "zurich-f.de/moreinfo.html": "ff992c85de89d9345d265e663930e0f66e679d862777b04e7d6dd513835bd834",
+    "zurich-m.de/dreams.html": "1fbee32ba3411dfb8325d9d3064942763c0e3ac68654482adc59cc06443ec29c",
+    "zurich-m.de/info.html": "e9a949b1f3aca08a2e037f2e7b22179e82a0a3ed80b8780392c4eab2eada9953",
+    "zurich-m.de/moreinfo.html": "d6dc4b036108ef54f84e4d555e3550e08e6cf592ded8b8017353a42839a4fb0a"
+  }
+}
