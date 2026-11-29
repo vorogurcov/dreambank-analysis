@@ -58,7 +58,7 @@ def run_notebook():
         # Keep the notebook's statistical routines reproducible and avoid BLAS oversubscription.
         env = {**os.environ, "OPENBLAS_NUM_THREADS": "1", "OMP_NUM_THREADS": "1", "MKL_NUM_THREADS": "1"}
         client.execute(env=env)
-        if not (work / archive).exists():
+        if (raw / archive).is_file() and not (work / archive).exists():
             shutil.copyfile(raw / archive, work / archive)
 
 

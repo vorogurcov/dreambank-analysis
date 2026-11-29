@@ -35,6 +35,7 @@ data/
 figures/
 notebooks/results/
 src/dreambank/results/
+/results/
 
 # Jupyter
 .ipynb_checkpoints/

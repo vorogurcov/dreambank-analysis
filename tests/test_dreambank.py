@@ -1,3 +1,5 @@
+import hashlib
+import json
 import tempfile
 import unittest
 from pathlib import Path
@@ -34,8 +36,8 @@ from dreambank.scraping.scraper import is_safe_series_id, series_ids_from_html
 
 ROOT = Path(__file__).resolve().parents[1]
 HTML = ROOT / "notebooks" / "data" / "raw" / "html"
-RESULTS = ROOT / "notebooks" / "results" / "DreamPoly"
-PROCESSED = RESULTS / "processed"
+RESULTS = ROOT / "tests" / "reference"
+
 
 
 def assert_csv(frame: pd.DataFrame, path: Path, *, rtol: float = 1e-8, atol: float = 1e-8, rename: dict[str, str] | None = None) -> None:
@@ -213,9 +215,9 @@ class ScrapeIdTests(unittest.TestCase):
 class SnapshotTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls) -> None:
-        cls.archive = read_archive(PROCESSED)
+        cls.archive = parse_html(HTML)
 
-    def test_read_parquet_returns_subclasses(self) -> None:
+    def test_parsed_subclasses_and_source_count_discrepancies(self) -> None:
         self.assertIs(type(self.archive.series), SeriesFrame)
         self.assertIs(type(self.archive.dreams), DreamsFrame)
         self.assertIs(type(self.archive.unique_dreams), DreamsFrame)
@@ -227,20 +229,24 @@ class SnapshotTests(unittest.TestCase):
         )
         self.assertEqual(mismatch, {"b", "college-f", "kenneth", "vonuslar.de"})
 
-    def test_parse_matches_parquet(self) -> None:
+    def test_parse_matches_original_table_hashes(self) -> None:
         parsed = parse_html(HTML)
-        self.assertEqual(len(parsed.series), 96)
-        self.assertEqual(len(parsed.dreams), 45058)
-        self.assertEqual(len(parsed.unique_dreams), 34838)
-        pd.testing.assert_frame_equal(parsed.series, self.archive.series, check_exact=True)
-        pd.testing.assert_frame_equal(parsed.dreams, self.archive.dreams, check_exact=True)
-        pd.testing.assert_frame_equal(parsed.unique_dreams, self.archive.unique_dreams, check_exact=True)
+        self.assertEqual(len(parsed.series), 97)
+        self.assertEqual(len(parsed.dreams), 45246)
+        self.assertEqual(len(parsed.unique_dreams), 35026)
+        expected = json.loads((RESULTS / "parsed_sha256.json").read_text())
+        for name, checksum in expected.items():
+            actual = pd.DataFrame(getattr(parsed, name)).drop(columns=["source_file"], errors="ignore").to_csv(index=False).encode()
+            self.assertEqual(hashlib.sha256(actual).hexdigest(), checksum, name)
+        self.assertEqual(set(parsed.dreams["source_file"]), {
+            f"data/raw/html/{series_id}/dreams.html" for series_id in parsed.series["series_id"]
+        })
 
 
 class AnalyticsTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls) -> None:
-        cls.archive = read_archive(PROCESSED)
+        cls.archive = parse_html(HTML)
 
     def test_emotions_and_length(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
@@ -339,9 +345,9 @@ class PipelineTests(unittest.TestCase):
             ):
                 self.assertIn(f"Запустил эксперимент {experiment}", text)
                 self.assertIn(f"Закончил эксперимент {experiment}", text)
-            self.assertEqual(len(archive.series), 96)
-            self.assertEqual(len(archive.dreams), 45058)
-            self.assertEqual(len(archive.unique_dreams), 34838)
+            self.assertEqual(len(archive.series), 97)
+            self.assertEqual(len(archive.dreams), 45246)
+            self.assertEqual(len(archive.unique_dreams), 35026)
             assert_csv(pd.read_csv(output / "izzy_by_age.csv", encoding="utf-8-sig"), RESULTS / "izzy_by_age.csv")
             assert_csv(
                 pd.read_csv(output / "topics_by_age.csv", encoding="utf-8-sig"),
@@ -372,6 +378,14 @@ class PipelineTests(unittest.TestCase):
                 figure = output / "figures" / name
                 self.assertGreater(figure.stat().st_size, 1000)
             self.assertTrue((output / "processed" / "dreams_simple.parquet").is_file())
+            charts = json.loads((output / "charts.json").read_text())
+            dashboard = json.loads((output / "grafana/dreambank.json").read_text())
+            metadata = json.loads((output / "run.json").read_text())
+            self.assertEqual(metadata["run_id"], charts["run_id"])
+            self.assertIn(metadata["run_id"], dashboard["description"])
+            self.assertEqual(metadata["dashboard"], "grafana/dreambank.json")
+            self.assertEqual(len(charts["tables"]), 20)
+            self.assertEqual(len(pd.read_csv(output / "extended/izzy_anger_null_slopes.csv")), 200)
             plt.close("all")
 
 

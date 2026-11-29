@@ -1,0 +1,11 @@
+apiVersion: 1
+providers:
+  - name: DreamBank
+    orgId: 1
+    folder: DreamBank
+    type: file
+    disableDeletion: false
+    allowUiUpdates: false
+    updateIntervalSeconds: 5
+    options:
+      path: /etc/grafana/dreambank
