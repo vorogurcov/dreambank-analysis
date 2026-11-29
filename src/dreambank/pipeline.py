@@ -4,6 +4,10 @@ from concurrent.futures import ProcessPoolExecutor, as_completed
 from dataclasses import dataclass, field
 from datetime import datetime
 import logging
+import argparse
+import json
+import time
+import tempfile
 import os
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -69,17 +73,42 @@ class PipelineConfig:
 
     html_root: Path = field(default_factory=default_html_root)
     output: Path = field(default_factory=default_output_dir)
+    workers: int = 1
+
+    def __post_init__(self) -> None:
+        if self.workers < 1:
+            raise ValueError("workers must be positive")
 
 
 def run(config: PipelineConfig | None = None) -> ParsedArchive:
     """Parse the snapshot and write the same tables and figures as the notebook."""
+    from dreambank.corpus import verify
+
     settings = config if config is not None else PipelineConfig()
+    started = time.monotonic()
+    snapshot = verify(settings.html_root)
+    logger.info("Corpus %s; input=%s output=%s workers=%s", snapshot["id"], settings.html_root, settings.output, settings.workers)
     output = Path(settings.output)
+    html = Path(settings.html_root).resolve()
+    if output.resolve() == html or html in output.resolve().parents:
+        raise ValueError("Output directory must be outside the fixed HTML snapshot")
+    workers = min(len(_EXPERIMENTS), settings.workers)
+    logger.info("Effective worker count: %s", workers)
     figures = output / "figures"
     output.mkdir(parents=True, exist_ok=True)
     figures.mkdir(parents=True, exist_ok=True)
+    (output / "run.json").unlink(missing_ok=True)
 
+    # Probe actual write permission before doing expensive calculations.
+    with tempfile.TemporaryFile(dir=output):
+        pass
+    logger.info("Starting HTML parsing")
+    stage = time.monotonic()
     archive = parse_html(settings.html_root)
+    counts = {"series": len(archive.series), "records": len(archive.dreams), "unique_texts": len(archive.unique_dreams)}
+    if counts != snapshot["counts"]:
+        raise ValueError(f"Parsed counts differ from fixed snapshot: {counts}")
+    logger.info("HTML parsing completed in %.2fs", time.monotonic() - stage)
     logger.info(
         "Собрал информацию из %s: %s серий, %s записей, %s уникальных текстов",
         settings.html_root,
@@ -87,22 +116,26 @@ def run(config: PipelineConfig | None = None) -> ParsedArchive:
         len(archive.dreams),
         len(archive.unique_dreams),
     )
+    stage = time.monotonic()
     processed = output / "processed"
     write_tables(archive, processed)
     logger.info("Обработал архив: %s", processed)
-    _run_experiments(processed, output, figures)
+    logger.info("Table export completed in %.2fs", time.monotonic() - stage)
+    _run_experiments(processed, output, figures, workers)
+    (output / "run.json").write_text(json.dumps({"corpus": snapshot["id"], "counts": counts, "workers": workers, "duration_seconds": time.monotonic() - started}, indent=2) + "\n")
     logger.info("Записал результаты: %s", output)
     return archive
 
 
-def _run_experiments(processed: Path, output: Path, figures: Path) -> None:
-    workers = min(len(_EXPERIMENTS), os.cpu_count() or 1)
+def _run_experiments(processed: Path, output: Path, figures: Path, workers: int) -> None:
+    workers = min(len(_EXPERIMENTS), workers)
     if workers == 1:
         archive = read_archive(processed)
         for name, detail in _EXPERIMENTS:
             logger.info("Запустил эксперимент %s: %s", name, detail)
+            stage = time.monotonic()
             _execute(name, archive, output, figures)
-            logger.info("Закончил эксперимент %s", name)
+            logger.info("Закончил эксперимент %s in %.2fs", name, time.monotonic() - stage)
         return
     logger.info("Считаю эксперименты параллельно, процессов: %s", workers)
     with ProcessPoolExecutor(max_workers=workers) as pool:
@@ -119,7 +152,9 @@ def _run_experiment(name: str, processed: Path, output: Path, figures: Path) -> 
     import matplotlib
 
     matplotlib.use("Agg", force=True)
+    started = time.monotonic()
     _execute(name, read_archive(processed), Path(output), Path(figures))
+    logger.info("Experiment %s duration %.2fs", name, time.monotonic() - started)
     return name
 
 
@@ -185,7 +220,16 @@ def main() -> None:
 
     matplotlib.use("Agg", force=True)
     logging.basicConfig(level=logging.INFO, format="%(asctime)s [%(levelname)s] %(message)s")
-    run()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--html-root", type=Path, default=default_html_root())
+    parser.add_argument("--output", type=Path, default=default_output_dir())
+    parser.add_argument("--workers", type=int, default=1)
+    args = parser.parse_args()
+    try:
+        run(PipelineConfig(html_root=args.html_root, output=args.output, workers=args.workers))
+    except Exception:
+        logger.exception("Analysis failed: input=%s output=%s workers=%s", args.html_root, args.output, args.workers)
+        raise SystemExit(1)
 
 
 def _close(figure: object) -> None:
