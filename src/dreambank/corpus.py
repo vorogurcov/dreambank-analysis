@@ -2,12 +2,15 @@
 
 import argparse
 import hashlib
+import http.client
 import json
 import logging
+import re
 from pathlib import Path
 import shutil
 import tarfile
 import tempfile
+import time
 import urllib.request
 
 RESOURCE = Path(__file__).parent / 'resources'
@@ -75,9 +78,33 @@ def prepare(root: Path | str, archive: Path | None = None) -> None:
         if source is None:
             source = scratch / 'dreambank.tar.xz'
             logger.info('Downloading fixed Zenodo archive %s', expected['id'])
-            request = urllib.request.Request(expected['archive_url'], headers={'User-Agent': 'DreamPoly educational project'})
-            with urllib.request.urlopen(request, timeout=120) as response, source.open('wb') as output:
-                shutil.copyfileobj(response, output)
+            for attempt in range(3):
+                try:
+                    size = expected.get('archive_size')
+                    offset = source.stat().st_size if source.exists() else 0
+                    offset = offset if size and offset < size else 0
+                    headers = {'User-Agent': 'DreamPoly educational project'}
+                    if offset:
+                        headers['Range'] = f'bytes={offset}-'
+                    request = urllib.request.Request(expected['archive_url'], headers=headers)
+                    with urllib.request.urlopen(request, timeout=120) as response:
+                        append = offset and getattr(response, 'status', 200) == 206
+                        if append:
+                            bounds = re.fullmatch(r'bytes (\d+)-(\d+)/(\d+)', response.headers.get('Content-Range', ''))
+                            if not bounds or int(bounds[1]) != offset or int(bounds[3]) != size:
+                                raise ValueError('Unexpected archive Content-Range')
+                        # A server ignoring Range returns 200: replace, never
+                        # append a second full archive to the partial download.
+                        with source.open('ab' if append else 'wb') as output:
+                            shutil.copyfileobj(response, output)
+                    if digest(source) != expected['archive_sha256']:
+                        raise ValueError('Downloaded archive SHA256 mismatch')
+                    break
+                except (OSError, ValueError, http.client.IncompleteRead) as error:
+                    if attempt == 2:
+                        raise
+                    logger.warning('Archive download attempt %s failed: %s; retrying', attempt + 1, error)
+                    time.sleep(attempt + 1)
         if digest(source) != expected['archive_sha256']:
             raise ValueError(f'Archive SHA256 mismatch: {source}')
         supplement = RESOURCE / 'hazel.tar.xz'
