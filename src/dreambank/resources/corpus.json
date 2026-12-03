@@ -1,7 +1,8 @@
 {
   "id": "dreambank-zenodo18159468-hazel-v1",
-  "archive_url": "https://zenodo.org/records/18159468/files/dreambank.tar.xz?download=1",
+  "archive_url": "https://zenodo.org/api/records/18159468/files/dreambank.tar.xz/content",
   "archive_sha256": "e24476e588d7d5e03e06b81c75c6429bb90ffe2f2ccc89bddea47060a4ee8d07",
+  "archive_size": 8319932,
   "supplement_sha256": "3b6c5d849cba02bd3cc6b3e898057b35643329dc9655e6909d03af5083dda225",
   "counts": {
     "series": 97,
