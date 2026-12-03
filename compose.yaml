@@ -1,22 +1,30 @@
 services:
   prepare:
+    build: .
     image: dreambank:coursework
     pull_policy: never
-    profiles: [tools]
-    user: "${LOCAL_UID:-1000}:${LOCAL_GID:-1000}"
-    command: [python, -m, dreambank.corpus, --html-root, /data/html]
+    user: "0:0"
+    command: [python, -m, dreambank.runtime, prepare, --html-root, /data/html, --output, /results, --uid, "${LOCAL_UID:-1000}", --gid, "${LOCAL_GID:-1000}"]
     volumes:
       - type: bind
         source: ${DREAMBANK_DATA_DIR:-./data}
         target: /data
         bind:
-          create_host_path: false
+          create_host_path: true
+      - type: bind
+        source: ${DREAMBANK_RESULTS_DIR:-./results/current}
+        target: /results
+        bind:
+          create_host_path: true
 
   analysis:
     build: .
     image: dreambank:coursework
     pull_policy: never
     network_mode: none
+    depends_on:
+      prepare:
+        condition: service_completed_successfully
     user: "${LOCAL_UID:-1000}:${LOCAL_GID:-1000}"
     command: [python, -m, dreambank, --html-root, /data/html, --output, /results, --workers, "${DREAMBANK_WORKERS:-2}"]
     volumes:
@@ -25,17 +33,20 @@ services:
         target: /data
         read_only: true
         bind:
-          create_host_path: false
+          create_host_path: true
       - type: bind
         source: ${DREAMBANK_RESULTS_DIR:-./results/current}
         target: /results
         bind:
-          create_host_path: false
+          create_host_path: true
 
   grafana:
     image: grafana/grafana:13.3.0
     pull_policy: missing
     profiles: [dashboard]
+    depends_on:
+      analysis:
+        condition: service_completed_successfully
     networks: [dashboard]
     healthcheck:
       test: [CMD-SHELL, "wget -q -O - http://127.0.0.1:3000/api/health >/dev/null || exit 1"]
@@ -63,7 +74,31 @@ services:
         target: /etc/grafana/dreambank
         read_only: true
         bind:
-          create_host_path: false
+          create_host_path: true
+
+  dashboard-metrics:
+    build: .
+    image: dreambank:coursework
+    pull_policy: never
+    profiles: [dashboard]
+    user: "${LOCAL_UID:-1000}:${LOCAL_GID:-1000}"
+    command: [python, -m, dreambank.runtime, publish, --output, /results, --grafana-url, "http://grafana:3000"]
+    networks: [dashboard]
+    depends_on:
+      grafana:
+        condition: service_healthy
+    healthcheck:
+      test: [CMD-SHELL, "test -f /results/runtime-ready.json"]
+      interval: 2s
+      timeout: 2s
+      retries: 30
+      start_period: 20s
+    volumes:
+      - type: bind
+        source: ${DREAMBANK_RESULTS_DIR:-./results/current}
+        target: /results
+        bind:
+          create_host_path: true
 
 volumes:
   grafana-state:

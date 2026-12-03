@@ -2,7 +2,7 @@
 
 from concurrent.futures import ProcessPoolExecutor, as_completed
 from dataclasses import dataclass, field
-from datetime import datetime
+from datetime import datetime, timezone
 import logging
 import argparse
 import json
@@ -85,8 +85,12 @@ def run(config: PipelineConfig | None = None) -> ParsedArchive:
     from dreambank.corpus import verify
 
     settings = config if config is not None else PipelineConfig()
+    started_at = datetime.now(timezone.utc).isoformat()
     started = time.monotonic()
+    durations = {}
+    stage = time.monotonic()
     snapshot = verify(settings.html_root)
+    durations['Проверка SHA-256'] = time.monotonic() - stage
     logger.info("Corpus %s; input=%s output=%s workers=%s", snapshot["id"], settings.html_root, settings.output, settings.workers)
     output = Path(settings.output)
     html = Path(settings.html_root).resolve()
@@ -98,6 +102,7 @@ def run(config: PipelineConfig | None = None) -> ParsedArchive:
     output.mkdir(parents=True, exist_ok=True)
     figures.mkdir(parents=True, exist_ok=True)
     (output / "run.json").unlink(missing_ok=True)
+    (output / "runtime-ready.json").unlink(missing_ok=True)
 
     # Probe actual write permission before doing expensive calculations.
     with tempfile.TemporaryFile(dir=output):
@@ -105,6 +110,7 @@ def run(config: PipelineConfig | None = None) -> ParsedArchive:
     logger.info("Starting HTML parsing")
     stage = time.monotonic()
     archive = parse_html(settings.html_root)
+    durations['Парсинг HTML'] = time.monotonic() - stage
     counts = {"series": len(archive.series), "records": len(archive.dreams), "unique_texts": len(archive.unique_dreams)}
     if counts != snapshot["counts"]:
         raise ValueError(f"Parsed counts differ from fixed snapshot: {counts}")
@@ -119,9 +125,12 @@ def run(config: PipelineConfig | None = None) -> ParsedArchive:
     stage = time.monotonic()
     processed = output / "processed"
     write_tables(archive, processed)
+    durations['Экспорт таблиц'] = time.monotonic() - stage
     logger.info("Обработал архив: %s", processed)
     logger.info("Table export completed in %.2fs", time.monotonic() - stage)
+    stage = time.monotonic()
     _run_experiments(processed, output, figures, workers)
+    durations['Пул экспериментов'] = time.monotonic() - stage
     from dreambank.reporting import export_results
 
     stage = time.monotonic()
@@ -129,7 +138,17 @@ def run(config: PipelineConfig | None = None) -> ParsedArchive:
     charts, dashboard = export_results(output, snapshot["id"])
     run_id = json.loads(charts.read_text())["run_id"]
     logger.info("Dashboard export completed in %.2fs: %s", time.monotonic() - stage, output / "grafana")
-    (output / "run.json").write_text(json.dumps({"run_id": run_id, "corpus": snapshot["id"], "counts": counts, "workers": workers, "dashboard": str(dashboard.relative_to(output)), "duration_seconds": time.monotonic() - started}, indent=2) + "\n")
+    durations['Экспорт дашборда'] = time.monotonic() - stage
+    from dreambank.runtime import system_info
+    from dreambank.reporting import write_json
+
+    write_json(output / "run.json", {
+        "run_id": run_id, "corpus": snapshot["id"], "counts": counts,
+        "workers": workers, "dashboard": str(dashboard.relative_to(output)),
+        "duration_seconds": time.monotonic() - started,
+        "started_at": started_at, "finished_at": datetime.now(timezone.utc).isoformat(),
+        "stages_seconds": durations, "system": system_info(),
+    })
     logger.info("Записал результаты: %s", output)
     return archive
 
